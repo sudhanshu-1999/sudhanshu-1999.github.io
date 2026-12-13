@@ -395,7 +395,7 @@ export const experience = [
       "Designed an asynchronous AI pipeline (submit → poll → retrieve) with retries, failure isolation and idempotent callbacks.",
       "Owned Apex, LWC and Flow delivery from design through production release.",
     ],
-    honours: ["Best Employee of the Year", "Young Talent of the Year"],
+    honours: [],
   },
   {
     kind: "edu" as const,
