@@ -1,6 +1,7 @@
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { ExternalLink, Lock, X } from "lucide-react";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useEffect, useRef } from "react";
 import type { Project } from "@/content/site";
 import { FlowStrip } from "./FlowStrip";
@@ -119,6 +120,12 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
                     Live demo: not public yet
                   </span>
                 )}
+                <Link
+                  href={`/projects/${project.slug}/`}
+                  className="inline-flex min-h-11 items-center px-2 text-[13px] font-semibold text-text underline decoration-red decoration-2 underline-offset-[6px] transition hover:text-gold hover:decoration-gold"
+                >
+                  Open as full page
+                </Link>
               </div>
 
               <div className="mt-10">

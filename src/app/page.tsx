@@ -10,10 +10,12 @@ import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
 import { Projects } from "@/components/Projects";
 import { Divider } from "@/components/ui/Divider";
+import { homeJsonLd } from "@/content/homeSchema";
 
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       <Loader />
       <ScrollProgress />
       <Nav />

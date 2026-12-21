@@ -2,6 +2,7 @@
 
 import { AnimatePresence, LayoutGroup, motion, useReducedMotion } from "motion/react";
 import { ArrowUpRight, ExternalLink, Lock } from "lucide-react";
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { projects, type Project } from "@/content/site";
 import { FlowStrip } from "./FlowStrip";
@@ -154,6 +155,14 @@ export function Projects() {
                             >
                               Read case study <ArrowUpRight className="h-3.5 w-3.5" />
                             </button>
+                            <Link
+                              href={`/projects/${p.slug}/`}
+                              className={`inline-flex min-h-11 items-center px-1 text-[13px] font-semibold underline decoration-2 underline-offset-[6px] transition-colors ${
+                                feature ? "text-ink decoration-red hover:decoration-ink" : "text-text decoration-red hover:text-gold hover:decoration-gold"
+                              }`}
+                            >
+                              Full page
+                            </Link>
                             {p.demo && (
                               <a
                                 href={p.demo}

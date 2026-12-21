@@ -136,6 +136,7 @@ export type Metric = { label: string; value: number; display: string };
 
 export type Project = {
   slug: string;
+  seoTitle: string; // page <title> for /projects/<slug>/, before " | Sudhanshu Singh"
   index: string;
   title: string;
   kicker: string;
@@ -159,6 +160,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "documind",
+    seoTitle: "DocuMind: Enterprise RAG & Agentic AI",
     index: "01",
     title: "DocuMind",
     kicker: "Multi-tenant enterprise RAG & agentic AI platform",
@@ -197,6 +199,7 @@ export const projects: Project[] = [
   },
   {
     slug: "fall-detection",
+    seoTitle: "YOLOv8 Fall Detection Case Study",
     index: "02",
     title: "Real-Time Fall Detection",
     kicker: "YOLOv8 computer vision · IIT Delhi capstone",
@@ -232,6 +235,7 @@ export const projects: Project[] = [
   },
   {
     slug: "document-intelligence",
+    seoTitle: "AI Document Intelligence: LLM Extraction",
     index: "03",
     title: "AI Document Intelligence",
     kicker: "Async LLM extraction pipeline for enterprise files",
@@ -260,6 +264,7 @@ export const projects: Project[] = [
   },
   {
     slug: "visual-product-search",
+    seoTitle: "Visual Product Search Case Study",
     index: "04",
     title: "Visual Product Search",
     kicker: "Image-to-image retrieval with a guarded vision-LLM re-ranker",
@@ -286,6 +291,7 @@ export const projects: Project[] = [
   },
   {
     slug: "salesforce-ai",
+    seoTitle: "Enterprise AI Integrations on Salesforce",
     index: "05",
     title: "Enterprise AI Integrations",
     kicker: "Production Salesforce engineering at CloudMetic",
@@ -311,6 +317,7 @@ export const projects: Project[] = [
   },
   {
     slug: "voyager-tracker",
+    seoTitle: "Voyager Live Tracker: 3D NASA Data",
     index: "06",
     title: "Voyager Live Tracker",
     kicker: "Real-time 3D tracker for Voyager 1 and 2, on NASA data",
@@ -348,6 +355,7 @@ export const projects: Project[] = [
   },
   {
     slug: "ml-ai-revision-explainer",
+    seoTitle: "ML & AI Revision Explainer",
     index: "07",
     title: "ML & AI Revision Explainer",
     kicker: "Animated, prerequisite-ordered notes from neural networks to agentic AI",
