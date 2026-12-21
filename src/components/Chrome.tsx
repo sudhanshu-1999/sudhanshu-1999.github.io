@@ -38,7 +38,7 @@ export function BackToTop() {
 }
 
 /**
- * Short boot sequence on page load (under a second). Rendered in the static HTML so there is
+ * Short boot sequence on page load (about 0.65 s including the fade; the hero entrance in Hero.tsx starts at about 0.25 s, as the loader fades). Rendered in the static HTML so there is
  * no flash of content first; a CSS failsafe hides it even if JavaScript never runs.
  */
 export function Loader() {
@@ -49,9 +49,9 @@ export function Loader() {
 
   useEffect(() => {
     const ms = reduce ? 0 : 1;
-    const t1 = setTimeout(() => setLine(1), 300 * ms);
-    const t2 = setTimeout(() => setLine(2), 600 * ms);
-    const t3 = setTimeout(() => setDone(true), 900 * ms);
+    const t1 = setTimeout(() => setLine(1), 130 * ms);
+    const t2 = setTimeout(() => setLine(2), 260 * ms);
+    const t3 = setTimeout(() => setDone(true), 400 * ms);
     return () => { clearTimeout(t1); clearTimeout(t2); clearTimeout(t3); };
   }, [reduce]);
 
@@ -62,7 +62,7 @@ export function Loader() {
           aria-hidden="true"
           className="loader-failsafe fixed inset-0 z-[100] grid place-items-center bg-bg"
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="w-56">
             <div className="mb-4 flex items-center gap-2.5">
