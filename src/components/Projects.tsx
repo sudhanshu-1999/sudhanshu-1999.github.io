@@ -179,7 +179,7 @@ export function Projects() {
                               </a>
                             ) : (
                               <span className={`inline-flex items-center gap-1.5 px-1 py-2 font-mono text-[11px] ${feature ? "text-ink/65" : "text-faint"}`}>
-                                <Lock className="h-3 w-3" /> {p.codeNote ?? "repo link coming soon"}
+                                <Lock className="h-3 w-3" /> {p.codeNote ?? "no public repo"}
                               </span>
                             )}
                           </div>

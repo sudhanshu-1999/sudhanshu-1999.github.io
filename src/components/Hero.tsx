@@ -105,7 +105,7 @@ export function Hero() {
             {...item(0.05)}
             className="mt-8 inline-block -rotate-2 border-2 border-ink bg-ivory px-3 py-1 font-mono text-sm font-semibold text-ink shadow-[4px_4px_0_0_var(--orange)]"
           >
-            {site.name}
+            {site.name} · Software &amp; AI Engineer
           </motion.p>
 
           <h1 className="mt-5 text-[2.9rem] font-extrabold leading-[0.98] tracking-[-0.03em] text-text sm:text-6xl lg:text-[5rem]">
@@ -113,7 +113,7 @@ export function Hero() {
               <motion.span {...line(0)} className="block origin-left">
                 Engineering
               </motion.span>
-            </span>
+            </span>{" "}
             <span className="block overflow-hidden pb-[0.12em] pr-3">
               <motion.span {...line(0.12)} className="type-offset block origin-left text-gold">
                 Intelligence.
@@ -126,8 +126,8 @@ export function Hero() {
           </motion.p>
 
           <motion.p {...item(0.26)} className="mt-4 max-w-xl text-pretty leading-relaxed text-muted">
-            AI engineer with 4 years shipping production enterprise software, now building agentic systems, RAG
-            platforms and the reliable backends underneath them: async pipelines, typed tool contracts and evaluation
+            Software and AI engineer in Greater Noida, India, with 4 years shipping production enterprise software,
+            now building agentic systems, RAG platforms and the reliable backends underneath them: async pipelines, typed tool contracts and evaluation
             that catches regressions before users do.
           </motion.p>
 
