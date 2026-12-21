@@ -13,6 +13,7 @@ export const site = {
   email: "sudhanshu01singh99@gmail.com",
   linkedin: "https://www.linkedin.com/in/sudhanshu-singh-1b3174179/",
   github: "https://github.com/sudhanshu-1999",
+  x: "https://x.com/12juggernaught",
   resume: "/resume.pdf",
 };
 
